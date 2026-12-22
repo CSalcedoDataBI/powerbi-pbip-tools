@@ -224,6 +224,8 @@ powerbi-pbip-tools/
     └── YourExample/
 ```
 
+**Did this help you?** Tell me what worked and what did not: [open an issue](https://github.com/CSalcedoDataBI/powerbi-pbip-tools/issues/new/choose) or [start a discussion](https://github.com/CSalcedoDataBI/powerbi-pbip-tools/discussions). Spanish is welcome too.
+
 ---
 
 ## 📄 License
